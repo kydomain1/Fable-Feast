@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article - Fable & Feast</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/article.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://pinterest.com" target="_blank" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+                <div class="header-date">
+                    <span id="current-date"></span>
+                </div>
+            </div>
+            
+            <div class="logo-section">
+                <h1 class="logo"><a href="index.html">Fable <span>&</span> Feast</a></h1>
+                <p class="tagline">Stories Worth Sharing, Life Worth Savoring</p>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#categories">Categories <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html#" data-category="fashion">Fashion & Accessories</a></li>
+                            <li><a href="index.html#" data-category="health">Health & Beauty</a></li>
+                            <li><a href="index.html#" data-category="home">Home & Garden</a></li>
+                            <li><a href="index.html#" data-category="travel">Travel & Accommodation</a></li>
+                            <li><a href="index.html#" data-category="finance">Finance & Insurance</a></li>
+                            <li><a href="index.html#" data-category="food">Food & Beverage</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Search articles...">
+                    <button id="search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                    <a href="search.html" class="search-link" aria-label="Go to search page" title="Advanced Search"><i class="fas fa-search-plus"></i></a>
+                </div>
+            </nav>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Article Content -->
+    <article class="article-page">
+        <div class="container">
+            <!-- Article Header -->
+            <div class="article-header" id="article-header">
+                <!-- Content loaded by JavaScript -->
+            </div>
+
+            <!-- Article Body -->
+            <div class="article-body" id="article-body">
+                <!-- Content loaded by JavaScript -->
+            </div>
+
+            <!-- Share Section -->
+            <div class="article-share">
+                <h4>Share This Article</h4>
+                <div class="share-buttons">
+                    <a href="#" class="share-btn facebook"><i class="fab fa-facebook-f"></i> Facebook</a>
+                    <a href="#" class="share-btn twitter"><i class="fab fa-twitter"></i> Twitter</a>
+                    <a href="#" class="share-btn pinterest"><i class="fab fa-pinterest-p"></i> Pinterest</a>
+                    <a href="#" class="share-btn linkedin"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                    <a href="#" class="share-btn email"><i class="fas fa-envelope"></i> Email</a>
+                </div>
+            </div>
+
+            <!-- Related Articles -->
+            <div class="related-articles">
+                <h3>You May Also Like</h3>
+                <div class="related-grid" id="related-articles">
+                    <!-- Content loaded by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Fable <span>&</span> Feast</h3>
+                    <p>Your source for lifestyle inspiration, from fashion to food, travel to home design. Discover stories worth sharing and life worth savoring.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://pinterest.com" target="_blank" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="index.html" data-category="fashion">Fashion & Accessories</a></li>
+                        <li><a href="index.html" data-category="health">Health & Beauty</a></li>
+                        <li><a href="index.html" data-category="home">Home & Garden</a></li>
+                        <li><a href="index.html" data-category="travel">Travel & Accommodation</a></li>
+                        <li><a href="index.html" data-category="finance">Finance & Insurance</a></li>
+                        <li><a href="index.html" data-category="food">Food & Beverage</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="advertise.html">Advertise</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-envelope"></i> hello@fableandfeast.com</li>
+                        <li><i class="fas fa-briefcase"></i> collaborate@fableandfeast.com</li>
+                        <li><i class="fas fa-pen-fancy"></i> editor@fableandfeast.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Fable & Feast. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/articles-data.js"></script>
+    <script src="js/article.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

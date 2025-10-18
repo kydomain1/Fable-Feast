@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fable & Feast - Modern Lifestyle Magazine</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://pinterest.com" target="_blank" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+                <div class="header-date">
+                    <span id="current-date"></span>
+                </div>
+            </div>
+            
+            <div class="logo-section">
+                <h1 class="logo">Fable <span>&</span> Feast</h1>
+                <p class="tagline">Stories Worth Sharing, Life Worth Savoring</p>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#categories">Categories <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" data-category="fashion">Fashion & Accessories</a></li>
+                            <li><a href="#" data-category="health">Health & Beauty</a></li>
+                            <li><a href="#" data-category="home">Home & Garden</a></li>
+                            <li><a href="#" data-category="travel">Travel & Accommodation</a></li>
+                            <li><a href="#" data-category="finance">Finance & Insurance</a></li>
+                            <li><a href="#" data-category="food">Food & Beverage</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Search articles...">
+                    <button id="search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                    <a href="search.html" class="search-link" aria-label="Go to search page" title="Advanced Search"><i class="fas fa-search-plus"></i></a>
+                </div>
+            </nav>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Featured Section -->
+    <section class="featured-section">
+        <div class="container">
+            <div class="featured-grid">
+                <article class="featured-main" data-article="1">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&h=800&fit=crop" alt="Fashion Trends">
+                        <div class="category-badge fashion">Fashion & Accessories</div>
+                    </div>
+                    <div class="article-content">
+                        <h2>Sustainable Fashion: The Future of Your Wardrobe</h2>
+                        <p class="article-meta">
+                            <span class="date"><i class="far fa-calendar"></i> March 15, 2025</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 6 min read</span>
+                        </p>
+                        <p class="excerpt">Discover how sustainable fashion is revolutionizing the industry with eco-friendly materials, ethical production practices, and timeless designs that make a difference.</p>
+                        <a href="article.html?id=1" class="read-more">Read Full Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <div class="featured-sidebar">
+                    <article class="featured-card" data-article="2">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=400&fit=crop" alt="Skincare">
+                            <div class="category-badge health">Health & Beauty</div>
+                        </div>
+                        <div class="article-content">
+                            <h3>The Complete Guide to Natural Skincare Routines</h3>
+                            <p class="article-meta">
+                                <span class="date"><i class="far fa-calendar"></i> June 8, 2025</span>
+                            </p>
+                            <a href="article.html?id=2" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="featured-card" data-article="3">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&h=400&fit=crop" alt="Home Interior">
+                            <div class="category-badge home">Home & Garden</div>
+                        </div>
+                        <div class="article-content">
+                            <h3>Transform Your Space: Modern Minimalist Interior Design</h3>
+                            <p class="article-meta">
+                                <span class="date"><i class="far fa-calendar"></i> January 22, 2025</span>
+                            </p>
+                            <a href="article.html?id=3" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Filter -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Articles</button>
+                <button class="filter-btn" data-filter="fashion">Fashion</button>
+                <button class="filter-btn" data-filter="health">Health & Beauty</button>
+                <button class="filter-btn" data-filter="home">Home & Garden</button>
+                <button class="filter-btn" data-filter="travel">Travel</button>
+                <button class="filter-btn" data-filter="finance">Finance</button>
+                <button class="filter-btn" data-filter="food">Food & Beverage</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Grid -->
+    <section class="articles-section">
+        <div class="container">
+            <div class="articles-grid" id="articles-container">
+                <!-- Article 4 -->
+                <article class="article-card travel" data-article="4">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=800&h=600&fit=crop" alt="Travel Destination">
+                        <div class="category-badge travel">Travel & Accommodation</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>Hidden Gems: Boutique Hotels Worth Discovering</h3>
+                        <p class="article-meta">
+                            <span class="date"><i class="far fa-calendar"></i> April 20, 2025</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 7 min read</span>
+                        </p>
+                        <p class="excerpt">Explore unique boutique hotels that offer extraordinary experiences, from historic mansions to modern architectural marvels.</p>
+                        <a href="article.html?id=4" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="article-card food" data-article="5">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&h=600&fit=crop" alt="Gourmet Food">
+                        <div class="category-badge food">Food & Beverage</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>Farm-to-Table: The Rise of Local Cuisine</h3>
+                        <p class="article-meta">
+                            <span class="date"><i class="far fa-calendar"></i> August 10, 2025</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 5 min read</span>
+                        </p>
+                        <p class="excerpt">Discover how the farm-to-table movement is reshaping our dining experiences with fresh, locally-sourced ingredients and sustainable practices.</p>
+                        <a href="article.html?id=5" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Product Recommendations -->
+                <article class="article-card fashion product-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1523359346063-d879354c0ea5?w=800&h=600&fit=crop" alt="Fashion Product">
+                        <div class="category-badge product">Product Review</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>Best Sustainable Fashion Brands 2025</h3>
+                        <p class="excerpt">Our curated selection of eco-conscious fashion brands that combine style with sustainability.</p>
+                        <a href="product.html?id=1" class="read-more">View Products <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="article-card health product-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800&h=600&fit=crop" alt="Beauty Products">
+                        <div class="category-badge product">Product Review</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>Top Natural Skincare Products</h3>
+                        <p class="excerpt">Expert-tested natural skincare products that deliver real results without harsh chemicals.</p>
+                        <a href="product.html?id=2" class="read-more">View Products <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="article-card home product-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&h=600&fit=crop" alt="Home Decor">
+                        <div class="category-badge product">Product Review</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>Must-Have Home Decor Items</h3>
+                        <p class="excerpt">Transform your living space with these carefully selected home decor essentials.</p>
+                        <a href="product.html?id=3" class="read-more">View Products <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="article-card travel product-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1553531384-cc64ac80f931?w=800&h=600&fit=crop" alt="Travel Gear">
+                        <div class="category-badge product">Product Review</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>Essential Travel Gear for 2025</h3>
+                        <p class="excerpt">Pack smarter with our selection of the best travel accessories and luggage.</p>
+                        <a href="product.html?id=4" class="read-more">View Products <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="page-btn prev" disabled><i class="fas fa-chevron-left"></i> Previous</button>
+                <div class="page-numbers">
+                    <button class="page-num active">1</button>
+                    <button class="page-num">2</button>
+                    <button class="page-num">3</button>
+                </div>
+                <button class="page-btn next">Next <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to our newsletter for the latest stories, tips, and exclusive content delivered to your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Fable <span>&</span> Feast</h3>
+                    <p>Your source for lifestyle inspiration, from fashion to food, travel to home design. Discover stories worth sharing and life worth savoring.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://pinterest.com" target="_blank" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#" data-category="fashion">Fashion & Accessories</a></li>
+                        <li><a href="#" data-category="health">Health & Beauty</a></li>
+                        <li><a href="#" data-category="home">Home & Garden</a></li>
+                        <li><a href="#" data-category="travel">Travel & Accommodation</a></li>
+                        <li><a href="#" data-category="finance">Finance & Insurance</a></li>
+                        <li><a href="#" data-category="food">Food & Beverage</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="advertise.html">Advertise</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-envelope"></i> hello@fableandfeast.com</li>
+                        <li><i class="fas fa-briefcase"></i> collaborate@fableandfeast.com</li>
+                        <li><i class="fas fa-pen-fancy"></i> editor@fableandfeast.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Fable & Feast. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

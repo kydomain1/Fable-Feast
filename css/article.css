@@ -1,0 +1,455 @@
+/* Article Page Styles */
+
+.article-page {
+    padding: 60px 0;
+    background-color: var(--white);
+}
+
+.article-page .container {
+    max-width: 900px;
+}
+
+.article-header {
+    text-align: center;
+    margin-bottom: 50px;
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.article-header .category-badge {
+    display: inline-block;
+    margin-bottom: 20px;
+    position: static;
+}
+
+.article-header h1 {
+    font-size: 56px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    color: var(--primary-color);
+}
+
+.article-header .article-meta {
+    justify-content: center;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.article-header .author-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.author-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.author-details {
+    text-align: left;
+}
+
+.author-name {
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--primary-color);
+}
+
+.author-title {
+    font-size: 14px;
+    color: var(--dark-gray);
+}
+
+.article-featured-image {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    margin-bottom: 50px;
+    border-radius: 5px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+    animation: zoomIn 0.8s ease;
+}
+
+@keyframes zoomIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.article-body {
+    font-size: 19px;
+    line-height: 1.8;
+    color: var(--text-color);
+    animation: fadeInUp 0.8s ease 0.2s both;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.article-body p {
+    margin-bottom: 25px;
+}
+
+.article-body h2 {
+    font-size: 38px;
+    margin: 50px 0 25px;
+    color: var(--primary-color);
+}
+
+.article-body h3 {
+    font-size: 30px;
+    margin: 40px 0 20px;
+    color: var(--primary-color);
+}
+
+.article-body img {
+    width: 100%;
+    height: auto;
+    margin: 40px 0;
+    border-radius: 5px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+.article-body blockquote {
+    border-left: 5px solid var(--secondary-color);
+    padding: 25px 30px;
+    margin: 40px 0;
+    background-color: var(--light-gray);
+    font-size: 22px;
+    font-style: italic;
+    color: var(--dark-gray);
+    border-radius: 0 5px 5px 0;
+}
+
+.article-body ul,
+.article-body ol {
+    margin: 30px 0;
+    padding-left: 40px;
+}
+
+.article-body li {
+    margin-bottom: 15px;
+}
+
+.article-body a {
+    color: var(--secondary-color);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.article-body a:hover {
+    color: var(--accent-color);
+}
+
+.article-intro {
+    font-size: 22px;
+    line-height: 1.7;
+    color: var(--dark-gray);
+    font-weight: 400;
+    margin-bottom: 40px;
+    padding: 30px;
+    background-color: var(--light-gray);
+    border-radius: 5px;
+}
+
+/* Article Share */
+.article-share {
+    margin: 60px 0;
+    padding: 40px;
+    background-color: var(--light-gray);
+    border-radius: 5px;
+    text-align: center;
+}
+
+.article-share h4 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: var(--primary-color);
+}
+
+.share-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.share-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 25px;
+    border-radius: 5px;
+    color: var(--white);
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: var(--transition);
+}
+
+.share-btn i {
+    font-size: 16px;
+}
+
+.share-btn.facebook {
+    background-color: #1877f2;
+}
+
+.share-btn.twitter {
+    background-color: #1da1f2;
+}
+
+.share-btn.pinterest {
+    background-color: #e60023;
+}
+
+.share-btn.linkedin {
+    background-color: #0077b5;
+}
+
+.share-btn.email {
+    background-color: #666;
+}
+
+.share-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Related Articles */
+.related-articles {
+    margin-top: 80px;
+    padding-top: 60px;
+    border-top: 2px solid var(--medium-gray);
+}
+
+.related-articles h3 {
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 50px;
+    color: var(--primary-color);
+}
+
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.related-card {
+    background-color: var(--white);
+    border: 1px solid var(--medium-gray);
+    overflow: hidden;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.related-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.related-card .article-image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.related-card .article-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.related-card:hover .article-image img {
+    transform: scale(1.1);
+}
+
+.related-card .article-content {
+    padding: 25px;
+}
+
+.related-card h4 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+    color: var(--primary-color);
+}
+
+.related-card .article-meta {
+    font-size: 13px;
+    color: var(--dark-gray);
+}
+
+/* Product Recommendations within Article */
+.product-recommendation {
+    background-color: var(--light-gray);
+    padding: 40px;
+    margin: 50px 0;
+    border-radius: 5px;
+    border-left: 5px solid var(--secondary-color);
+}
+
+.product-recommendation h3 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: var(--primary-color);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.product-item {
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    transition: var(--transition);
+}
+
+.product-item:hover {
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transform: translateY(-3px);
+}
+
+.product-image {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.product-info h4 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: var(--primary-color);
+}
+
+.product-rating {
+    color: var(--secondary-color);
+    margin-bottom: 8px;
+}
+
+.product-price {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+.product-link {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.product-link:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .article-header h1 {
+        font-size: 42px;
+    }
+    
+    .article-featured-image {
+        height: 400px;
+    }
+    
+    .related-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .article-header h1 {
+        font-size: 36px;
+    }
+    
+    .article-body {
+        font-size: 17px;
+    }
+    
+    .article-body h2 {
+        font-size: 30px;
+    }
+    
+    .article-body h3 {
+        font-size: 24px;
+    }
+    
+    .article-featured-image {
+        height: 300px;
+    }
+    
+    .related-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .share-buttons {
+        flex-direction: column;
+    }
+    
+    .share-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .product-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .product-image {
+        width: 100%;
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .article-header h1 {
+        font-size: 28px;
+    }
+    
+    .article-body {
+        font-size: 16px;
+    }
+    
+    .article-intro {
+        font-size: 18px;
+        padding: 20px;
+    }
+    
+    .article-body blockquote {
+        font-size: 18px;
+        padding: 20px;
+    }
+}
+
